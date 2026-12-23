@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cozy_elk_4787), committed 
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Cost Share Within Category](./practice/sql/cost-share-within-category) | SQL | Medium | 2026-12-22 |
+| [Heavy Clouds](./practice/sql/heavy-clouds) | SQL | Medium | 2026-12-22 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-12-17 |
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-11-21 |
 | [The Cache That Ate the Cluster](./practice/sql/the-cache-that-ate-the-cluster) | SQL | Medium | 2026-11-14 |
