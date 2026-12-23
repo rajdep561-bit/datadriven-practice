@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cozy_elk_4787), committed 
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-11-14 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-11-08 |
 | [Seven Days Later](./practice/sql/seven-days-later) | SQL | Hard | 2026-11-08 |
-| [Errors With Service Health](./practice/sql/errors-with-service-health) | SQL | Hard | 2026-11-07 |
+| [In Sickness and in Health](./practice/sql/in-sickness-and-in-health) | SQL | Hard | 2026-11-07 |
 
 <!-- datadriven:index:end -->
 
