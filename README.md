@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/cozy_elk_4787), committed 
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Anatomy of a Crash](./practice/sql/anatomy-of-a-crash) | SQL | Medium | 2026-12-30 |
 | [The Slow Build](./practice/sql/the-slow-build) | SQL | Medium | 2026-12-28 |
 | [Heavy Clouds Back East](./practice/sql/heavy-clouds-back-east) | SQL | Medium | 2026-12-27 |
 | [The Repo Elder](./practice/sql/the-repo-elder) | SQL | Medium | 2026-12-25 |
